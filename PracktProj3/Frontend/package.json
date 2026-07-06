@@ -1,0 +1,16 @@
+{
+    "name": "multimedia-chat-spa",
+    "version": "1.0.0",
+    "description": "Клієнтська частина чат-додатка",
+    "main": "dist/app.js",
+    "scripts": {
+        "build": "tsc",
+        "start": "npx tsc && npx live-server dist"
+    },
+    "devDependencies": {
+        "typescript": "^5.9.3"
+    },
+    "dependencies": {
+        "live-server": "^1.2.2"
+    }
+}

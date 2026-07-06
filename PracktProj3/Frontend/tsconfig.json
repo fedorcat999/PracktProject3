@@ -1,0 +1,14 @@
+{
+    "compilerOptions": {
+        "target": "ES6",
+        "module": "es6",
+        "outDir": "./dist",
+        "rootDir": "./src",
+        "strict": true,
+        "skipLibCheck": true,
+        "lib": [ "dom", "es6" ]
+    },
+    "exclude": [
+        "node_modules"
+    ]
+}
